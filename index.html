@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Capsule Atelier — Hanbok-Inspired Modern</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <p class="eyebrow">Digital Moodboard &amp; Capsule Curator</p>
+    <h1>Hanbok-Inspired Modern</h1>
+    <p class="subtitle">
+      A contemporary capsule wardrobe blending traditional Korean silhouettes—<em>jeogori</em> lines, <em>chima</em> volume, and <em>goreum</em> ties—with everyday minimalist styling.
+    </p>
+
+    <div class="controls">
+      <div class="filters" role="group" aria-label="Filter by styling mood">
+        <button class="filter-btn active" data-filter="all">All Pieces</button>
+        <button class="filter-btn" data-filter="jeogori">Jeogori Layers</button>
+        <button class="filter-btn" data-filter="bottoms">Chima &amp; Trousers</button>
+        <button class="filter-btn" data-filter="streetwear">Seoul Street</button>
+        <button class="filter-btn" data-filter="monochrome">Monochrome</button>
+      </div>
+      <div class="capsule-counter">
+        Saved to Capsule: <strong id="saved-count">0</strong>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="moodboard-grid" class="grid" aria-live="polite">
+
+      <!-- Card 1 -->
+      <article class="card" data-category="jeogori monochrome">
+        <div class="img-wrap">
+          <img src="C:\Users\Aditi Suryawanshi\Desktop\capsule atelier\k1.jpg" alt="Cropped Jeogori Linen Jacket" />
+          <button class="save-btn">+ Save</button>
+        </div>
+        <div class="card-body">
+          <span class="card-meta">Outerwear · Layering</span>
+          <h2>Cropped Jeogori Linen Jacket</h2>
+          <p class="styling-note">Pair the cropped curved-sleeve silhouette with high-waisted wide trousers and a crisp white inner tee.</p>
+          <div class="swatches">
+            <button class="swatch" data-hex="#F4F1EA"><span class="swatch-dot" style="background:#F4F1EA"></span>#F4F1EA</button>
+            <button class="swatch" data-hex="#C9BFB0"><span class="swatch-dot" style="background:#C9BFB0"></span>#C9BFB0</button>
+            <button class="swatch" data-hex="#2B2A27"><span class="swatch-dot" style="background:#2B2A27"></span>#2B2A27</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="card" data-category="bottoms jeogori">
+        <div class="img-wrap">
+          <img src="C:\Users\Aditi Suryawanshi\Desktop\capsule atelier\k2.jpg" alt="Pleated Wrap Chima Skirt" />
+          <button class="save-btn">+ Save</button>
+        </div>
+        <div class="card-body">
+          <span class="card-meta">Bottoms · Statement</span>
+          <h2>Pleated Wrap Chima Skirt</h2>
+          <p class="styling-note">Full-volume pleated wrap anchored at the waist—style down with minimalist sneakers or sleek ankle boots.</p>
+          <div class="swatches">
+            <button class="swatch" data-hex="#3D405B"><span class="swatch-dot" style="background:#3D405B"></span>#3D405B</button>
+            <button class="swatch" data-hex="#8F9BB3"><span class="swatch-dot" style="background:#8F9BB3"></span>#8F9BB3</button>
+            <button class="swatch" data-hex="#E8E4DC"><span class="swatch-dot" style="background:#E8E4DC"></span>#E8E4DC</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="card" data-category="jeogori streetwear">
+        <div class="img-wrap">
+          <img src="C:\Users\Aditi Suryawanshi\Desktop\capsule atelier\k3.jpg" alt="Asymmetric Goreum Tie Shirt" />
+          <button class="save-btn">+ Save</button>
+        </div>
+        <div class="card-body">
+          <span class="card-meta">Top · Minimalist</span>
+          <h2>Asymmetric Goreum Tie Shirt</h2>
+          <p class="styling-note">Features a ribbon side-tie nod to traditional goreum cords. Leave one tie draped loose for movement.</p>
+          <div class="swatches">
+            <button class="swatch" data-hex="#FFFFFF"><span class="swatch-dot" style="background:#FFFFFF"></span>#FFFFFF</button>
+            <button class="swatch" data-hex="#D8CFC4"><span class="swatch-dot" style="background:#D8CFC4"></span>#D8CFC4</button>
+            <button class="swatch" data-hex="#5E5A54"><span class="swatch-dot" style="background:#5E5A54"></span>#5E5A54</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="card" data-category="bottoms streetwear">
+        <div class="img-wrap">
+          <img src="C:\Users\Aditi Suryawanshi\Desktop\capsule atelier\k4.jpg" alt="Wide Balloon Baji Trousers" />
+          <button class="save-btn">+ Save</button>
+        </div>
+        <div class="card-body">
+          <span class="card-meta">Bottoms · Utility</span>
+          <h2>Wide Balloon Baji Trousers</h2>
+          <p class="styling-note">Inspired by traditional tapered-ankle baji pants. Balances structured boxy blazers and cropped knits.</p>
+          <div class="swatches">
+            <button class="swatch" data-hex="#4A4E4D"><span class="swatch-dot" style="background:#4A4E4D"></span>#4A4E4D</button>
+            <button class="swatch" data-hex="#A3A8A0"><span class="swatch-dot" style="background:#A3A8A0"></span>#A3A8A0</button>
+            <button class="swatch" data-hex="#1E1F1E"><span class="swatch-dot" style="background:#1E1F1E"></span>#1E1F1E</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 5 -->
+      <article class="card" data-category="streetwear monochrome">
+        <div class="img-wrap">
+          <img src="C:\Users\Aditi Suryawanshi\Desktop\capsule atelier\k5.jpg" alt="Sheer Organza Cheollik Coat" />
+          <button class="save-btn">+ Save</button>
+        </div>
+        <div class="card-body">
+          <span class="card-meta">Outerwear · Editorial</span>
+          <h2>Sheer Organza Cheollik Coat</h2>
+          <p class="styling-note">Translucent pleated overcoat layered over an all-black monochrome base for sharp architectural contrast.</p>
+          <div class="swatches">
+            <button class="swatch" data-hex="#1C1B19"><span class="swatch-dot" style="background:#1C1B19"></span>#1C1B19</button>
+            <button class="swatch" data-hex="#6E7075"><span class="swatch-dot" style="background:#6E7075"></span>#6E7075</button>
+            <button class="swatch" data-hex="#E6E4DF"><span class="swatch-dot" style="background:#E6E4DF"></span>#E6E4DF</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 6 -->
+      <article class="card" data-category="jeogori monochrome">
+        <div class="img-wrap">
+          <img src="C:\Users\Aditi Suryawanshi\Desktop\capsule atelier\k6.jpg" alt="Structured Git Collar Vest" />
+          <button class="save-btn">+ Save</button>
+        </div>
+        <div class="card-body">
+          <span class="card-meta">Layering · Tailored</span>
+          <h2>Structured Git Collar Vest</h2>
+          <p class="styling-note">Highlights the clean V-neck git collar edge. Works effortlessly over turtlenecks in cooler Seoul weather.</p>
+          <div class="swatches">
+            <button class="swatch" data-hex="#262422"><span class="swatch-dot" style="background:#262422"></span>#262422</button>
+            <button class="swatch" data-hex="#8C7B6B"><span class="swatch-dot" style="background:#8C7B6B"></span>#8C7B6B</button>
+            <button class="swatch" data-hex="#F2ECE1"><span class="swatch-dot" style="background:#F2ECE1"></span>#F2ECE1</button>
+          </div>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Curated by Aditi Suryawanshi &middot; Visual concept &amp; frontend prototype using inspiration imagery.</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
